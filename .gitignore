@@ -1,0 +1,9 @@
+# Local lab notes and secrets stay on this machine.
+.secrets/
+.env
+
+# macOS
+.DS_Store
+
+# PowerShell / Windows noise
+*.log
