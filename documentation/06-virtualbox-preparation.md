@@ -1,6 +1,6 @@
 # Step 6 — Preparing the VirtualBox VMs
 
-![The same photo: VirtualBox details show EFI, piix3 and no TPM device](../screenshots/autopilot-devices-and-vm-hardware.webp)
+![The same photo: VirtualBox details show EFI, piix3 and no TPM device](../screenshots/IMG_5254.jpeg)
 
 *The VM details pane: innotek GmbH, piix3, EFI, Secure Boot off - and no TPM row at all.*
 

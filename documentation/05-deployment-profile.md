@@ -1,6 +1,6 @@
 # Step 5 — The deployment profile, and its assignment
 
-![Windows Autopilot devices with four serials, Profile status Assigned, VirtualBox details below](../screenshots/autopilot-devices-and-vm-hardware.webp)
+![Windows Autopilot devices with four serials, Profile status Assigned, VirtualBox details below](../screenshots/IMG_5254.jpeg)
 
 *The result of the assignment: every record shows Profile status Assigned.*
 

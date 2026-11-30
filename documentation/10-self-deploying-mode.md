@@ -1,6 +1,6 @@
 # Step 10 — Why self-deploying mode cannot work on these VMs
 
-![The same photo: VirtualBox details show no TPM device](../screenshots/autopilot-devices-and-vm-hardware.webp)
+![The same photo: VirtualBox details show no TPM device](../screenshots/IMG_5254.jpeg)
 
 *No TPM device is configured, so there is no endorsement key to attest with.*
 

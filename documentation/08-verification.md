@@ -1,6 +1,6 @@
 # Step 8 — Verification: three layers, in order
 
-![Windows Autopilot devices with the profile assigned and enrolment still unknown](../screenshots/autopilot-devices-and-vm-hardware.webp)
+![Windows Autopilot devices with the profile assigned and enrolment still unknown](../screenshots/IMG_5254.jpeg)
 
 *The tenant side of the check: records assigned, enrolment still Unknown until a sign-in happens.*
 
